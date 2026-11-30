@@ -50,6 +50,22 @@ Senior DevOps Engineer focused on cloud infrastructure, automation, containers, 
 
 ---
 
+## 🎓 Education
+
+- **Postgraduate Degree in Artificial Intelligence** — Pontifical Catholic University of Minas Gerais (PUC Minas), 2024–2025
+- **MBA in Strategic IT Management** — Pontifical Catholic University of Minas Gerais (PUC Minas), 2024–2025
+- **Bachelor's Degree in Computer Science** — Pontifical Catholic University of Minas Gerais (PUC Minas), 2010–2014
+
+---
+
+## 🏅 Certifications
+
+- AWS Certified Solutions Architect
+- Certified Kubernetes Administrator (CKA)
+- Fluig X RM Integration
+
+---
+
 ## 📊 GitHub
 
 <p align="center">
