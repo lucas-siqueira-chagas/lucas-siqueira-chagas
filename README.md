@@ -68,7 +68,7 @@ Senior DevOps Engineer focused on cloud infrastructure, automation, containers, 
 
 ## 🌐 Professional Memberships
 
-- IEEE Senior Member
+- [IEEE Senior Member](https://www.ieee.org/membership/senior)
 
 ---
 
