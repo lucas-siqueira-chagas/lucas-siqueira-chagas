@@ -63,6 +63,9 @@ Senior DevOps Engineer focused on cloud infrastructure, automation, containers, 
 - AWS Certified Solutions Architect
 - Certified Kubernetes Administrator (CKA)
 - Fluig X RM Integration
+- Oracle Cloud IaaS: Compute and Storage Fundamentals Ed1 LVC
+- Oracle Database Cloud for Oracle DBAs (OCI-C) LVC
+- AWS Certified Cloud Practitioner
 
 ---
 
