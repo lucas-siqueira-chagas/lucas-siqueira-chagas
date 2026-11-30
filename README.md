@@ -75,15 +75,6 @@ Senior DevOps Engineer focused on cloud infrastructure, automation, containers, 
 
 ---
 
-## 📊 GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lucas-siqueira-chagas&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucas-siqueira-chagas&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
-</p>
-
----
-
 <p align="center">
   <a href="https://www.linkedin.com/in/lucas-schagas/">Let’s connect on LinkedIn</a>
 </p>
