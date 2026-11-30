@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About me
 
-Senior DevOps Engineer focused on cloud infrastructure, automation, containers, and reliable software delivery. I work with code and infrastructure as a system: scalable, observable, secure, and easy to maintain.
+Senior DevOps Engineer focused on cloud infrastructure, automation, containers, and reliable software delivery. I manage the scalability of highly critical financial systems serving thousands of users every day, building platforms that are observable, secure, and easy to maintain.
 
 - ☁️ Working with cloud infrastructure and AWS
 - 🐳 Building and operating containerized environments
