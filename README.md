@@ -1,7 +1,7 @@
 # Hi, I'm Lucas Siqueira Chagas 👋
 
 <p align="center">
-  <b>Senior DevOps Engineer</b>
+  <b>Senior DevOps Engineer at Itaú Unibanco</b>
   <br>
   <i>Building reliable platforms and making software delivery simpler.</i>
 </p>
