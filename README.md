@@ -1,5 +1,7 @@
 # Hi, I'm Lucas Siqueira Chagas 👋
 
+[English](README.md) | [Português](README.pt-BR.md)
+
 <p align="center">
   <b>Senior DevOps Engineer at Itaú Unibanco</b>
   <br>
